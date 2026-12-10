@@ -3,7 +3,7 @@ A collection of my work during the **CWIE international cooperative education pr
 
 ---
 
-## 📌 About the Internship
+## About the Internship
 
 | | |
 |---|---|
@@ -15,12 +15,12 @@ A collection of my work during the **CWIE international cooperative education pr
 
 **About ST United:** A Vietnamese technology company founded in 2016 and based in Da Nang. It provides IT outsourcing and web/mobile software development, and also offers Agile coaching and startup incubation to clients from Japan, Australia, the United States, France and other countries.
 
-## 🎯 Objectives
+## Objectives
 - Learn the full software development lifecycle in a professional team using Agile/Scrum
 - Build skills in frontend, backend, software testing, and AI-assisted development
 - Apply everything learned in a team-based final project, from planning to deployment
 
-## 🗓️ Internship Plan
+## Internship Plan
 
 | Week | Dates | Topic | Output | Status |
 |------|-------|-------|--------|:------:|
@@ -59,14 +59,14 @@ A collection of my work during the **CWIE international cooperative education pr
 └── README.md
 ```
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 **Frontend:** HTML5, CSS3, JavaScript (ES6+), ReactJS, React Router
 **Backend:** Node.js, Express, SQL, ORM
 **Testing:** Postman, Playwright / Selenium, Jira, unit testing
 **Workflow:** Git, GitHub, Agile/Scrum
 **AI tools:** Google AI Studio, ChatGPT, claude
 
-## 🚀 Final Project
+## Final Project
 A project built across Weeks 10–14 to apply what I learned during the internship.
 - **Project name:** [TBD]
 - **Description:** [TBD]
@@ -76,7 +76,7 @@ A project built across Weeks 10–14 to apply what I learned during the internsh
 ## 💡 Lessons Learned
 - [To be updated during the internship]
 
-## 🙏 Acknowledgements
+## Acknowledgements
 Thanks to Khon Kaen University, FPT Global Internship Program, ST United, and my mentors and supervisors for this opportunity.
 
 ---

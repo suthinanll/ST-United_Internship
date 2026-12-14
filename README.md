@@ -24,9 +24,9 @@ A collection of my work during the **CWIE international cooperative education pr
 
 | Week | Dates | Topic | Output | Status |
 |------|-------|-------|--------|:------:|
-| 1 | 23/11 – 27/11 | Onboarding, Agile/Scrum, Git workflow | Git repo with branching strategy, Agile/Scrum summary | ⬜ |
-| 2 | 30/11 – 04/12 | AI prompt engineering (Google AI Studio, ChatGPT) | AI prompt practice report, tested prompts | ⬜ |
-| 3 | 07/12 – 11/12 | HTML5, CSS (Flexbox/Grid), JavaScript ES6+ | Responsive static web pages | ⬜ |
+| 1 | 23/11 – 27/11 | Onboarding, Agile/Scrum, Git workflow | Git repo with branching strategy, Agile/Scrum summary | ✅ |
+| 2 | 30/11 – 04/12 | AI prompt engineering (Google AI Studio, ChatGPT) | AI prompt practice report, tested prompts | ✅ |
+| 3 | 07/12 – 11/12 | HTML5, CSS (Flexbox/Grid), JavaScript ES6+ | Responsive static web pages | ✅ |
 | 4 | 14/12 – 18/12 | ReactJS, React Router, REST API integration | React app with API integration | ⬜ |
 | 5 | 21/12 – 25/12 | Node.js/Express, SQL, ORM, authentication | CRUD REST API + API docs (Swagger/Postman) | ⬜ |
 | 6 | 28/12 – 01/01 | Software testing fundamentals, test design, Jira | Test plan, test cases, bug reports | ⬜ |

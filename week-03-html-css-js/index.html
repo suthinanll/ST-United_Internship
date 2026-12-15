@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LearnRWD — Responsive Web Design</title>
+    <meta
+      name="description"
+      content="Learn responsive web design with semantic HTML5, pure CSS Flexbox and Grid, and ES6+ JavaScript."
+    />
+    <meta property="og:title" content="LearnRWD — Responsive Web Design" />
+    <meta
+      property="og:description"
+      content="Learn responsive web design with semantic HTML5, pure CSS Flexbox and Grid, and ES6+ JavaScript."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Site Header: logo on left, centered menu, CTA button on right -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#hero" class="logo">LearnRWD</a>
+
+        <!-- Mobile hamburger toggle button -->
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M4 7H20M4 12H20M4 17H20"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+            />
+          </svg>
+        </button>
+
+        <!-- Centered navigation menu -->
+        <nav id="primary-nav" class="main-nav" aria-label="Main navigation">
+          <ul class="nav-list">
+            <li><a href="#hero" class="nav-link">Home</a></li>
+            <li><a href="#what-is-rwd" class="nav-link">Screen Sizes</a></li>
+            <li><a href="#lessons" class="nav-link">Lessons</a></li>
+          </ul>
+        </nav>
+
+        <!-- Right-side primary CTA button -->
+        <a href="#lessons" class="btn btn-primary header-cta">Start Learning</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="hero" class="hero-section">
+        <div class="container hero-content">
+          <span class="mono-label">LearnRWD</span>
+
+          <h1 class="hero-title">
+            <span class="title-dark">Build Websites That Fit</span>
+            <span class="title-light">Every Screen Size Naturally</span>
+          </h1>
+
+          <p class="hero-description">
+            Master responsive web design from the ground up. Learn how viewport
+            breakpoints work, write clean layouts with pure CSS, and understand
+            when CSS frameworks make sense.
+          </p>
+
+          <!-- Flexbox button container -->
+          <div class="hero-actions">
+            <a href="#lessons" class="btn btn-primary">Start Learning</a>
+            <a href="#what-is-rwd" class="btn btn-outline">What is RWD?</a>
+          </div>
+
+          <!-- Inline SVG illustration showing Desktop, Tablet, and Mobile layouts -->
+          <div class="hero-illustration" aria-label="Responsive devices illustration">
+            <svg viewBox="0 0 720 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="rwd-diagram-title">
+              <title id="rwd-diagram-title">Desktop, tablet, and mobile responsive layout wireframes</title>
+              <!-- Desktop frame -->
+              <rect x="40" y="24" width="320" height="200" rx="8" fill="#FFFFFF" stroke="#D4D4CE" stroke-width="1.5" />
+              <line x1="40" y1="52" x2="360" y2="52" stroke="#E5E5E0" stroke-width="1.5" />
+              <circle cx="58" cy="38" r="4" fill="#619DC6" />
+              <circle cx="72" cy="38" r="4" fill="#D4D4CE" />
+              <circle cx="86" cy="38" r="4" fill="#D4D4CE" />
+              <rect x="64" y="72" width="170" height="16" rx="3" fill="#619DC6" fill-opacity="0.2" />
+              <rect x="64" y="102" width="84" height="96" rx="4" fill="#F4F0E2" stroke="#D4D4CE" />
+              <rect x="158" y="102" width="84" height="96" rx="4" fill="#F4F0E2" stroke="#D4D4CE" />
+              <rect x="252" y="102" width="84" height="96" rx="4" fill="#F4F0E2" stroke="#D4D4CE" />
+
+              <!-- Tablet frame -->
+              <rect x="400" y="44" width="160" height="180" rx="10" fill="#FFFFFF" stroke="#D4D4CE" stroke-width="1.5" />
+              <line x1="400" y1="68" x2="560" y2="68" stroke="#E5E5E0" stroke-width="1.5" />
+              <rect x="418" y="84" width="124" height="14" rx="3" fill="#619DC6" fill-opacity="0.25" />
+              <rect x="418" y="110" width="58" height="92" rx="4" fill="#F4F0E2" stroke="#D4D4CE" />
+              <rect x="484" y="110" width="58" height="92" rx="4" fill="#F4F0E2" stroke="#D4D4CE" />
+
+              <!-- Mobile frame -->
+              <rect x="596" y="76" width="84" height="148" rx="10" fill="#FFFFFF" stroke="#619DC6" stroke-width="1.75" />
+              <line x1="624" y1="88" x2="652" y2="88" stroke="#D4D4CE" stroke-width="2" stroke-linecap="round" />
+              <rect x="610" y="104" width="56" height="12" rx="3" fill="#619DC6" fill-opacity="0.3" />
+              <rect x="610" y="126" width="56" height="36" rx="4" fill="#F4F0E2" stroke="#D4D4CE" />
+              <rect x="610" y="170" width="56" height="36" rx="4" fill="#F4F0E2" stroke="#D4D4CE" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Intro Section: "What is Responsive Web Design?" -->
+      <section id="what-is-rwd" class="intro-section">
+        <div class="container">
+          <span class="mono-label mono-label-light">01 · Core Concept</span>
+          <h2 class="section-title">What is Responsive Web Design?</h2>
+          <p class="intro-description">
+            Responsive Web Design (RWD) ensures a single HTML and CSS codebase
+            adapts smoothly to any viewport width—stacking cleanly on phones,
+            expanding on tablets, and opening into multi-column grids on desktops.
+          </p>
+
+          <!-- Device breakpoints row -->
+          <div class="devices-list">
+            <div class="device-item">
+              <svg class="device-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="7" y="2" width="10" height="20" rx="2" stroke="currentColor" stroke-width="1.75" />
+                <line x1="11" y1="18.5" x2="13" y2="18.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+              </svg>
+              <span class="mono-label mono-label-light">&lt; 768px</span>
+              <h3>Mobile</h3>
+              <p>Single-column flow, comfortable tap targets, and a collapsible menu.</p>
+            </div>
+
+            <div class="device-item">
+              <svg class="device-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="4" y="3" width="16" height="18" rx="2" stroke="currentColor" stroke-width="1.75" />
+                <line x1="11" y1="18.5" x2="13" y2="18.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+              </svg>
+              <span class="mono-label mono-label-light">768px – 1023px</span>
+              <h3>Tablet</h3>
+              <p>Expanded horizontal navigation and balanced 3-column content grids.</p>
+            </div>
+
+            <div class="device-item">
+              <svg class="device-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="13" rx="2" stroke="currentColor" stroke-width="1.75" />
+                <path d="M8 20H16M12 17V20" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+              </svg>
+              <span class="mono-label mono-label-light">1024px+</span>
+              <h3>Desktop</h3>
+              <p>Generous white space and full 4-column layouts for effortless scanning.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lessons / Articles Section -->
+      <section id="lessons" class="lessons-section">
+        <div class="container">
+          <span class="mono-label">02 · Curriculum</span>
+          <h2 class="section-title">Start With the Fundamentals</h2>
+
+          <!-- Responsive CSS Grid: 1 col mobile, 3 cols tablet, 4 cols desktop -->
+          <div class="lessons-grid">
+            <article class="lesson-card">
+              <span class="mono-label">Lesson 01 · Viewports</span>
+              <svg class="card-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M4 8V4H8M16 4H20V8M20 16V20H16M8 20H4V16"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <h3>Screen Sizes &amp; Breakpoints</h3>
+              <p>
+                Understand CSS pixels, the viewport meta tag, and how mobile-first
+                media queries scale designs at 768px and 1024px.
+              </p>
+            </article>
+
+            <article class="lesson-card">
+              <span class="mono-label">Lesson 02 · Pure CSS</span>
+              <svg class="card-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="5" width="7" height="14" rx="1.5" stroke="currentColor" stroke-width="1.75" />
+                <rect x="14" y="5" width="7" height="14" rx="1.5" stroke="currentColor" stroke-width="1.75" />
+              </svg>
+              <h3>Layouts With Flexbox</h3>
+              <p>
+                Align navigation bars, center items, and space button groups along
+                a single axis without extra wrapper hacks.
+              </p>
+            </article>
+
+            <article class="lesson-card">
+              <span class="mono-label">Lesson 03 · Pure CSS</span>
+              <svg class="card-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.75" />
+                <rect x="13" y="3" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.75" />
+                <rect x="3" y="13" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.75" />
+                <rect x="13" y="13" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.75" />
+              </svg>
+              <h3>Two-Dimensional CSS Grid</h3>
+              <p>
+                Create clean card galleries using grid-template-columns, fr units,
+                and gap properties that adapt per breakpoint.
+              </p>
+            </article>
+
+            <article class="lesson-card">
+              <span class="mono-label">Lesson 04 · Frameworks</span>
+              <svg class="card-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M12 12L20 7.5M12 12V21M12 12L4 7.5"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <h3>CSS Frameworks Overview</h3>
+              <p>
+                Compare component frameworks like Bootstrap and utility-first tools
+                like Tailwind CSS—and learn why pure CSS fundamentals come first.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 LearnRWD. Built with semantic HTML, pure CSS, and ES6+ JavaScript.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

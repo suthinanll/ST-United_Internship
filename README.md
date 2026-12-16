@@ -24,21 +24,21 @@ A collection of my work during the **CWIE international cooperative education pr
 
 | Week | Dates | Topic | Output | Status |
 |------|-------|-------|--------|:------:|
-| 1 | 23/11 – 27/11 | Onboarding, Agile/Scrum, Git workflow | Git repo with branching strategy, Agile/Scrum summary | ✅ |
-| 2 | 30/11 – 04/12 | AI prompt engineering (Google AI Studio, ChatGPT) | AI prompt practice report, tested prompts | ✅ |
-| 3 | 07/12 – 11/12 | HTML5, CSS (Flexbox/Grid), JavaScript ES6+ | Responsive static web pages | ✅ |
-| 4 | 14/12 – 18/12 | ReactJS, React Router, REST API integration | React app with API integration | ⬜ |
-| 5 | 21/12 – 25/12 | Node.js/Express, SQL, ORM, authentication | CRUD REST API + API docs (Swagger/Postman) | ⬜ |
-| 6 | 28/12 – 01/01 | Software testing fundamentals, test design, Jira | Test plan, test cases, bug reports | ⬜ |
-| 7 | 04/01 – 08/01 | API testing (Postman), Playwright/Selenium, unit testing | Postman collection, automated tests | ⬜ |
-| 8 | 11/01 – 15/01 | Frontend features, cross-testing, code review | UI modules, cross-testing report | ⬜ |
-| 9 | 18/01 – 22/01 | Mini Landing Page / Portfolio website | Responsive React website | ⬜ |
-| 10 | 25/01 – 29/01 | Final project kickoff: scope, requirements, architecture | Project proposal, backlog, test plan | ⬜ |
-| – | 01/02 – 14/02 | 🧧 Lunar New Year (Tet) holiday | – | – |
-| 11 | 15/02 – 19/02 | Sprint 1: core features | Core features implemented | ⬜ |
-| 12 | 22/02 – 26/02 | Sprint 2: integration, automated tests | Mid-progress demo, integrated app | ⬜ |
-| 13 | 01/03 – 05/03 | Testing, bug fixing, optimization, staging deploy | Test execution report, deployed build | ⬜ |
-| 14 | 08/03 – 10/03 | Documentation, handover, final presentation | Final presentation, evaluation report | ⬜ |
+| 1 | 23/11/2026 – 27/11/2026 | Onboarding, Agile/Scrum, Git workflow | Git repo with branching strategy, Agile/Scrum summary | ✅ |
+| 2 | 30/11/2026 – 04/12/2026 | AI prompt engineering (Google AI Studio, ChatGPT) | AI prompt practice report, tested prompts | ✅ |
+| 3 | 07/12/2026 – 11/12/2026 | HTML5, CSS (Flexbox/Grid), JavaScript ES6+ | Responsive static web pages | ✅ |
+| 4 | 14/12/2026 – 18/12/2026 | ReactJS, React Router, REST API integration | React app with API integration | ⬜ |
+| 5 | 21/12/2026 – 25/12/2026 | Node.js/Express, SQL, ORM, authentication | CRUD REST API + API docs (Swagger/Postman) | ⬜ |
+| 6 | 28/12/2026 – 01/01/2027 | Software testing fundamentals, test design, Jira | Test plan, test cases, bug reports | ⬜ |
+| 7 | 04/01/2027 – 08/01/2027 | API testing (Postman), Playwright/Selenium, unit testing | Postman collection, automated tests | ⬜ |
+| 8 | 11/01/2027 – 15/01/2027 | Frontend features, cross-testing, code review | UI modules, cross-testing report | ⬜ |
+| 9 | 18/01/2027 – 22/01/2027 | Mini Landing Page / Portfolio website | Responsive React website | ⬜ |
+| 10 | 25/01/2027 – 29/01/2027 | Final project kickoff: scope, requirements, architecture | Project proposal, backlog, test plan | ⬜ |
+| – | 01/02/2027 – 14/02/2027 | 🧧 Lunar New Year (Tet) holiday | – | – |
+| 11 | 15/02/2027 – 19/02/2027 | Sprint 1: core features | Core features implemented | ⬜ |
+| 12 | 22/02/2027 – 26/02/2027 | Sprint 2: integration, automated tests | Mid-progress demo, integrated app | ⬜ |
+| 13 | 01/03/2027 – 05/03/2027 | Testing, bug fixing, optimization, staging deploy | Test execution report, deployed build | ⬜ |
+| 14 | 08/03/2027 – 10/03/2027 | Documentation, handover, final presentation | Final presentation, evaluation report | ⬜ |
 
 > Status: ⬜ Not started · 🟨 In progress · ✅ Done
 > Weekly cycle: tasks are assigned on Monday and results are presented to the team on Friday for feedback.

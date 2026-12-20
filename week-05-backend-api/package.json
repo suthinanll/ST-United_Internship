@@ -1,0 +1,13 @@
+{
+  "name": "taskflow",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "npm --prefix server install && npm --prefix client install",
+    "start": "concurrently -k -n api,web \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "db:reset": "npm --prefix server run db:reset"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}

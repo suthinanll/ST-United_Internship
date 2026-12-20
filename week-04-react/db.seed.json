@@ -1,0 +1,156 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "name": "Internship Portfolio",
+      "description": "A responsive website that shows my internship work."
+    },
+    {
+      "id": "project-2",
+      "name": "TaskFlow App",
+      "description": "Kanban task manager built with React and a REST API."
+    },
+    {
+      "id": "project-3",
+      "name": "Campus Event Website",
+      "description": "Event list and sign-up pages for a student club."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "title": "Collect project screenshots",
+      "description": "Pick two clear screenshots per project.",
+      "status": "Done",
+      "priority": "Low",
+      "dueDate": "2026-12-14",
+      "projectId": "project-1"
+    },
+    {
+      "id": "task-2",
+      "title": "Write the About section",
+      "description": "Short introduction, skills and goals.",
+      "status": "Done",
+      "priority": "Medium",
+      "dueDate": "2026-12-16",
+      "projectId": "project-1"
+    },
+    {
+      "id": "task-3",
+      "title": "Design the home page layout",
+      "description": "Desktop and mobile wireframes.",
+      "status": "In Progress",
+      "priority": "High",
+      "dueDate": "2026-12-21",
+      "projectId": "project-1"
+    },
+    {
+      "id": "task-4",
+      "title": "Build the contact form",
+      "description": "Validate required fields before sending.",
+      "status": "To Do",
+      "priority": "Medium",
+      "dueDate": "2026-12-28",
+      "projectId": "project-1"
+    },
+    {
+      "id": "task-5",
+      "title": "Deploy to GitHub Pages",
+      "description": "",
+      "status": "To Do",
+      "priority": "Low",
+      "dueDate": "",
+      "projectId": "project-1"
+    },
+    {
+      "id": "task-6",
+      "title": "Set up React with Vite",
+      "description": "Install Tailwind CSS and shadcn/ui.",
+      "status": "Done",
+      "priority": "High",
+      "dueDate": "2026-12-15",
+      "projectId": "project-2"
+    },
+    {
+      "id": "task-7",
+      "title": "Create page routes",
+      "description": "Home, Projects, Board, Login and 404.",
+      "status": "Done",
+      "priority": "High",
+      "dueDate": "2026-12-16",
+      "projectId": "project-2"
+    },
+    {
+      "id": "task-8",
+      "title": "Connect the temporary API",
+      "description": "Use fetch with json-server.",
+      "status": "Done",
+      "priority": "Medium",
+      "dueDate": "2026-12-17",
+      "projectId": "project-2"
+    },
+    {
+      "id": "task-9",
+      "title": "Handle loading and error states",
+      "description": "Show a retry button when the API is offline.",
+      "status": "In Progress",
+      "priority": "Medium",
+      "dueDate": "2026-12-18",
+      "projectId": "project-2"
+    },
+    {
+      "id": "task-10",
+      "title": "Build the Express backend",
+      "description": "Replace json-server with our own API.",
+      "status": "To Do",
+      "priority": "High",
+      "dueDate": "2026-12-25",
+      "projectId": "project-2"
+    },
+    {
+      "id": "task-11",
+      "title": "List page requirements",
+      "description": "Agree on the pages with the club.",
+      "status": "Done",
+      "priority": "Medium",
+      "dueDate": "2026-12-11",
+      "projectId": "project-3"
+    },
+    {
+      "id": "task-12",
+      "title": "Create the event card",
+      "description": "Title, date, place and image.",
+      "status": "In Progress",
+      "priority": "Medium",
+      "dueDate": "2026-12-22",
+      "projectId": "project-3"
+    },
+    {
+      "id": "task-13",
+      "title": "Add a search box",
+      "description": "Search events by name.",
+      "status": "To Do",
+      "priority": "Low",
+      "dueDate": "2026-12-29",
+      "projectId": "project-3"
+    },
+    {
+      "id": "task-14",
+      "title": "Build the sign-up form",
+      "description": "",
+      "status": "To Do",
+      "priority": "High",
+      "dueDate": "2027-01-05",
+      "projectId": "project-3"
+    },
+    {
+      "id": "task-15",
+      "title": "Test on mobile screens",
+      "description": "Check 375px and 768px widths.",
+      "status": "To Do",
+      "priority": "Medium",
+      "dueDate": "2027-01-08",
+      "projectId": "project-3"
+    }
+  ]
+}

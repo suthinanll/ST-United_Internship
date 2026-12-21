@@ -1,0 +1,10 @@
+Summary,Issue Type,Priority,Labels,Description
+"Review the TaskFlow test plan",Task,High,week-6,"Read test-plan.md and agree on the scope."
+"Run the manual test cases: Accounts and Security",Task,High,week-6,"AUTH-01 to AUTH-16 and SEC-01 to SEC-05 in test-cases.xlsx."
+"Run the manual test cases: Projects and Tasks",Task,High,week-6,"PROJ-01 to PROJ-12 and TASK-01 to TASK-13 in test-cases.xlsx."
+"Run the manual test cases: Home and Interface",Task,Medium,week-6,"HOME-01 to HOME-06 and UI-01 to UI-06 in test-cases.xlsx."
+"Report the bugs and retest the fixes",Task,High,week-6,"Add each bug to bug-reports.md and to Jira."
+"Run the Postman collection",Task,Medium,week-7,"Import TaskFlow.postman_collection.json and run it."
+"Run and extend the unit and Playwright tests",Task,Medium,week-7,"See the exercises in the Week 7 README."
+"Changing a task's status also changes its title and description",Bug,High,bug-001,"Steps: 1. Create a task with the title T. 2. Send PATCH /api/tasks/1 with status Done. Expected: only the status changes. Actual: the title and description became Medium. Fixed on 20/12/2026."
+"The next user lands on the previous user's page after signing in",Bug,Medium,bug-002,"Steps: 1. Sign in as user A and open Projects. 2. Sign out. 3. Sign in as user B. Expected: Home opens. Actual: Projects opens. Fixed on 20/12/2026."

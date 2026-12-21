@@ -1,0 +1,17 @@
+{
+  "name": "taskflow-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "npm run test:unit && npm run test:api && npm run test:e2e",
+    "test:unit": "vitest run",
+    "test:api": "node scripts/run-postman.js",
+    "test:e2e": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "newman": "^6.2.3",
+    "vitest": "^5.1.2"
+  }
+}

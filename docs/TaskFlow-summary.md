@@ -18,6 +18,24 @@ I built it step by step as the mini project of my Intern Plan, Weeks 4 to 7, wit
 | 6 | Manual testing | Test plan, 58 test cases, bug reports | Prepared, testing not started |
 | 7 | Automated testing | Unit, API (Postman) and browser (Playwright) tests | Tests written, all passing |
 
+## Try it with the test account
+
+The app runs on your own computer (it is not online). A test account with sample projects and tasks is created by the seed script.
+
+| | |
+|---|---|
+| **Email** | `demo@taskflow.test` |
+| **Password** | The `DEMO_PASSWORD` value in `week-05-backend-api/server/.env.example` |
+
+This account is for local testing only and holds sample data, not real data.
+
+1. In `week-05-backend-api`, run `npm install` and then `npm run setup`.
+2. Copy `server/.env.example` to `server/.env` and set `JWT_SECRET` (see the Week 5 README).
+3. Run `npm run db:reset` to create the test account and sample data. It deletes everything in the database first, including other accounts.
+4. Run `npm start`, open http://localhost:5173 and sign in with the test account.
+
+You can also try the API in Swagger at http://localhost:4000/api-docs.
+
 ## Features
 
 - **Accounts:** register, sign in, sign out. Each user sees only their own data.

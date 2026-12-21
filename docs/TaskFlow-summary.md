@@ -25,7 +25,7 @@ The app runs on your own computer (it is not online). A test account with sample
 | | |
 |---|---|
 | **Email** | `demo@taskflow.test` |
-| **Password** | The `DEMO_PASSWORD` value in `week-05-backend-api/server/.env.example` |
+| **Password** | `taskflow-demo` |
 
 This account is for local testing only and holds sample data, not real data.
 

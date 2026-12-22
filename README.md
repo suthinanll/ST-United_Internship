@@ -29,8 +29,8 @@ A collection of my work during the **CWIE international cooperative education pr
 | 3 | 07/12/2026 – 11/12/2026 | HTML5, CSS (Flexbox/Grid), JavaScript ES6+ | Responsive static web pages | ✅ |
 | 4 | 14/12/2026 – 18/12/2026 | ReactJS, React Router, REST API integration | React app with API integration | ✅  |
 | 5 | 21/12/2026 – 25/12/2026 | Node.js/Express, SQL, ORM, authentication | CRUD REST API + API docs (Swagger/Postman) | ✅  |
-| 6 | 28/12/2026 – 01/01/2027 | Software testing fundamentals, test design, Jira | Test plan, test cases, bug reports | ⬜ |
-| 7 | 04/01/2027 – 08/01/2027 | API testing (Postman), Playwright/Selenium, unit testing | Postman collection, automated tests | ⬜ |
+| 6 | 28/12/2026 – 01/01/2027 | Software testing fundamentals, test design, Jira | Test plan, test cases, bug reports | ✅ |
+| 7 | 04/01/2027 – 08/01/2027 | API testing (Postman), Playwright/Selenium, unit testing | Postman collection, automated tests | ✅ |
 | 8 | 11/01/2027 – 15/01/2027 | Frontend features, cross-testing, code review | UI modules, cross-testing report | ⬜ |
 | 9 | 18/01/2027 – 22/01/2027 | Mini Landing Page / Portfolio website | Responsive React website | ⬜ |
 | 10 | 25/01/2027 – 29/01/2027 | Final project kickoff: scope, requirements, architecture | Project proposal, backlog, test plan | ⬜ |
